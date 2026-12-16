@@ -1,6 +1,8 @@
 # Twelve Lies — Spot the Difference
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-7b2d8b)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400)
+[![make.fun](https://make.fun/badge/best-spot-the-difference-game-20261216-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/muhammadaldy198/twelve-lies-1216/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400/leaderboard)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/muhammadaldy198/twelve-lies-1216/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400)
 
 One postcard tells the truth; the other tells twelve-plus lies about it.
 Twelve places — harbor, lantern market, station, orchard, lighthouse coast,
